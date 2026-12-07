@@ -25,10 +25,6 @@ JDK 24 이상과 공식 [BetterHud 1.14.1](https://github.com/toxicity188/Better
 java patch/PatchBossBar.java BetterHud-bukkit-1.14.1.jar BetterHud-bukkit-1.14.1-hidebar.jar
 ```
 
-## 알려진 제한
-
-- `merge-boss-bar: false`이므로 다른 플러그인의 보스바가 함께 표시되면 HUD 위치가 밀릴 수 있습니다.
-
 ## 라이선스
 
 MIT. 원본 BetterHud © toxicity188 ([LICENSE](LICENSE))
